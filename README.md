@@ -1,4 +1,6 @@
 # Integrando-o-ChatGPT-com-Node-e-React
+
+<!-- testes -->[![Testes](https://img.shields.io/badge/testes-7%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
 <div align="center">
 
 # 🤖 ChatGPT Clone

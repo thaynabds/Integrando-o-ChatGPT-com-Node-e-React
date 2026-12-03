@@ -5,7 +5,7 @@ const SYSTEM_PROMPT = `Você é um assistente virtual inteligente, útil e amig�
 Responda de forma clara, objetiva e em português brasileiro quando não especificado outro idioma.
 Mantenha o contexto da conversa e seja preciso nas informações que fornecer.`;
 
-function conteudos(messages) {
+export function conteudos(messages) {
   const itens = [];
   for (const mensagem of messages) {
     if (!mensagem || typeof mensagem.content !== "string" || !mensagem.content.trim()) {
@@ -85,7 +85,7 @@ export async function getChatResponse(messages) {
   return texto;
 }
 
-function textoDoEvento(linha) {
+export function textoDoEvento(linha) {
   const limpa = linha.trim();
   if (!limpa.startsWith("data:")) return "";
   const payload = limpa.slice(5).trim();
